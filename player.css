@@ -1,0 +1,8 @@
+* { box-sizing: border-box; }
+body { margin: 0; color: #29231d; background: #eee8da; font: 15px/1.4 system-ui, sans-serif; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 78px; padding: .8rem 1.3rem; background: #fffdf7; border-bottom: 1px solid #d5c9b6; }
+header span { color: #96734a; font-size: .65rem; font-weight: 750; letter-spacing: .15em; }
+h1 { margin: 0; font-size: 1.35rem; }
+header p { color: #6d6354; font-size: .82rem; text-align: right; }
+#map { width: 100%; height: calc(100vh - 78px); min-height: 300px; background: #ded8c9; }
+@media (max-width: 600px) { header p { max-width: 50%; } }
